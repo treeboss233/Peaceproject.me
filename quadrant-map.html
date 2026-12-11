@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Permitted-but-Shamed Gap — Quadrant Hypothesis Map | Peace Project</title>
+<meta name="description" content="A hypothesis map, not findings: formal permissibility plotted against social enforcement intensity, with testable placements awaiting Gap Index measurement.">
+<link rel="canonical" href="https://peaceproject.me/quadrant-map.html">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Peace Project">
+<meta property="og:title" content="The Permitted-but-Shamed Gap — Quadrant Hypothesis Map">
+<meta property="og:description" content="Hypothesis map, not findings — placements are testable propositions expected to move once measured.">
+<meta property="og:url" content="https://peaceproject.me/quadrant-map.html">
+<meta property="og:image" content="https://peaceproject.me/assets/og-image.svg">
+<style>
+  :root{--bg:#0b0d12;--panel:#141922;--line:#2a3038;--text:#e8e8ea;--body:#c7ccd6;--muted:#a7b0c0;--accent-soft:#a78bff;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.7;padding:56px 6% 72px}
+  .wrap{max-width:1020px;margin:0 auto}
+  a{color:var(--accent-soft);text-decoration:none}a:hover{text-decoration:underline}
+  a:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px;border-radius:4px}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--accent-soft);margin-bottom:16px}
+  h1{font-size:clamp(30px,4.5vw,48px);font-weight:400;line-height:1.2}
+  .sub{color:var(--muted);font-family:var(--sans);font-size:15px;margin:14px 0 8px}
+  .notfindings{font-family:var(--sans);font-weight:700;color:var(--text);background:rgba(109,74,255,.16);border:1px solid #6d4aff;border-radius:8px;padding:14px 18px;margin:22px 0}
+  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:8px}
+  .hint{display:none;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin:0 0 8px}
+  @media(max-width:760px){.hint{display:block}}
+  .chart{position:relative;width:100%;min-width:720px;aspect-ratio:100/72;border:2px solid #444;border-radius:6px;background:var(--panel);overflow:hidden;font-family:var(--sans)}
+  .quad{position:absolute;width:50%;height:50%;padding:30px 14px 12px}
+  /* Axes: top = policed/shamed, bottom = ignored, left = punished by law, right = permitted */
+  .q-tl{top:0;left:0;background:#1d2733}       /* Q1 Suppressed */
+  .q-tr{top:0;right:0;background:#3a2a6e}      /* Q2 The Gap */
+  .q-bl{top:50%;left:0;background:#232323}     /* Q4 Reverse Gap */
+  .q-br{top:50%;right:0;background:#1a2b1e}    /* Q3 Accepted */
+  .vline{position:absolute;left:50%;top:0;bottom:0;width:3px;background:#555;transform:translateX(-50%);z-index:5}
+  .hline{position:absolute;top:50%;left:0;right:0;height:3px;background:#555;z-index:5}
+  .qh{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+  .qn{font-size:11px;color:#c2c8d4;margin-top:2px}
+  .q-tl .qh{color:#9db4d0}.q-tr .qh{color:#cfc2ff}.q-bl .qh{color:#bbb}.q-br .qh{color:#a8d0a8}
+  .edge{position:absolute;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#a7b0c0;font-weight:700;z-index:6;white-space:nowrap}
+  .edge.top{top:6px;left:50%;transform:translateX(-50%)}
+  .edge.bottom{bottom:6px;left:50%;transform:translateX(-50%)}
+  .edge.left{left:6px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg)}
+  .edge.right{right:6px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%)}
+  .pt{position:absolute;z-index:10;display:flex;align-items:center;gap:7px;transform:translate(0,-50%)}
+  .pt .dot{margin-left:-6px}
+  .pt.flip{flex-direction:row-reverse;transform:translate(-100%,-50%)}
+  .pt.flip .dot{margin-left:0;margin-right:-6px}
+  .dot{width:12px;height:12px;border-radius:50%;background:#fff;flex:0 0 auto}
+  .pt.gap .dot{background:#8c6dff;box-shadow:0 0 12px 3px rgba(140,109,255,.55)}
+  .lbl{font-size:12.5px;font-weight:600;background:rgba(10,12,18,.86);padding:3px 7px;border-radius:4px;white-space:nowrap}
+  .pt.gap .lbl{color:#d9ccff}
+  .legend,.note,p{font-family:var(--sans);font-size:14px;color:var(--body);margin-top:16px;max-width:820px}
+  .note{border-top:1px solid var(--line);padding-top:14px;color:var(--muted)}
+  footer{font-family:var(--sans);font-size:12px;color:var(--muted);border-top:1px solid var(--line);margin-top:48px;padding-top:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="kicker"><a href="index.html">← Peace Project</a> · The Framework</p>
+  <h1>The Permitted-but-Shamed Gap</h1>
+  <p class="sub">Placement hypotheses: formal permissibility × social enforcement intensity</p>
+  <p class="notfindings">Hypothesis map, not findings. Every placement below is a testable proposition, not a measured score or proof — and we expect placements to move once they are measured.</p>
+  <p class="hint">On a small screen, swipe sideways to see the whole chart.</p>
+  <div class="scroll" tabindex="0" aria-label="Quadrant hypothesis chart, scrollable sideways on small screens">
+  <div class="chart" role="img" aria-label="Quadrant chart. Horizontal axis: punished by law on the left to permitted by law on the right. Vertical axis: policed or shamed by society at the top to ignored by society at the bottom. Top left is Suppressed, top right is The Gap, bottom left is Reverse Gap, bottom right is Accepted. Placements are listed in the text below the chart.">
+    <div class="quad q-tl"><div class="qh">Q1 · Suppressed</div><div class="qn">forbidden and enforced</div></div>
+    <div class="quad q-tr"><div class="qh">Q2 · The Gap — our focus</div><div class="qn">permitted by law, punished by society</div></div>
+    <div class="quad q-bl"><div class="qh">Q4 · Reverse Gap</div><div class="qn">illegal, socially shrugged off</div></div>
+    <div class="quad q-br"><div class="qh">Q3 · Accepted</div><div class="qn">reference / control zone</div></div>
+    <div class="vline"></div><div class="hline"></div>
+    <div class="edge top">Policed / Shamed by Society ↑</div>
+    <div class="edge bottom">Ignored by Society ↓</div>
+    <div class="edge left">Punished by Law ←</div>
+    <div class="edge right">Permitted by Law →</div>
+
+    <!-- Q1 Suppressed: left, top -->
+    <div class="pt" style="left:18%;top:34%"><div class="dot"></div><div class="lbl">Saudi Arabia (baseline)</div></div>
+    <div class="pt" style="left:27%;top:16%"><div class="dot"></div><div class="lbl">Iran — morality enforcement</div></div>
+    <!-- Q4 Reverse Gap: left, bottom -->
+    <div class="pt" style="left:20%;top:86%"><div class="dot"></div><div class="lbl">Dormant sodomy laws</div></div>
+    <div class="pt" style="left:33%;top:70%"><div class="dot"></div><div class="lbl">Western sex-work regimes</div></div>
+    <!-- Q3 Accepted: right, bottom -->
+    <div class="pt flip" style="left:82%;top:80%"><div class="dot"></div><div class="lbl">Secular Western Europe</div></div>
+    <div class="pt" style="left:64%;top:91%"><div class="dot"></div><div class="lbl">Nordic cohabitation</div></div>
+    <!-- Q2 The Gap: right, top -->
+    <div class="pt gap" style="left:64%;top:11%"><div class="dot"></div><div class="lbl">★ US diaspora communities</div></div>
+    <div class="pt gap flip" style="left:86%;top:20%"><div class="dot"></div><div class="lbl">Decriminalized, not destigmatized</div></div>
+    <div class="pt gap" style="left:61%;top:29%"><div class="dot"></div><div class="lbl">Cohabitation — MENA</div></div>
+    <div class="pt gap flip" style="left:84%;top:35%"><div class="dot"></div><div class="lbl">Divorce — Catholic contexts</div></div>
+    <div class="pt gap" style="left:57%;top:42%"><div class="dot"></div><div class="lbl">Non-practice of religion</div></div>
+    <div class="pt gap flip" style="left:90%;top:47%"><div class="dot"></div><div class="lbl">Legal alcohol, Muslim-majority</div></div>
+  </div>
+  </div>
+  <p class="legend"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#8c6dff;box-shadow:0 0 8px rgba(140,109,255,.6)"></span> Hypothesized high-gap placement (awaiting Gap Index measurement) &nbsp;&nbsp; <span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#fff"></span> Reference placement</p>
+  <p><strong>How to read it:</strong> Q1 Suppressed — Saudi Arabia (baseline), Iran morality enforcement. Q2 The Gap — US diaspora communities, decriminalized but not destigmatized behavior, cohabitation in MENA contexts, divorce in Catholic contexts, non-practice of religion, and legal alcohol in some Muslim-majority contexts. Q3 Accepted — secular Western Europe, Nordic cohabitation. Q4 Reverse Gap — dormant sodomy laws, some Western sex-work regimes. Several of these vary a great deal by country, community, behavior, and time; that variation is exactly what measurement is for.</p>
+  <p class="note">Core claim to be tested: gap size predicts the <em>cost</em>; the enforcement channel (state → protest · family → domestic violence · economic → silence) predicts <em>who pays it</em>. No placement here is a measured Gap Index score.</p>
+  <p><a href="index.html#framework">← Back to the framework</a></p>
+  <footer><div>Peace Project · peaceproject.me</div><div>All research described is pending funding and independent ethics approval. Hypotheses are not findings.</div></footer>
+</main>
+</body>
+</html>
